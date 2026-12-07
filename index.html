@@ -154,7 +154,7 @@
       .spark circle { fill: var(--surface); stroke: var(--bar); stroke-width: 2; }
       .trend-row.home .spark circle { fill: var(--home-soft); stroke: var(--home); }
       .spark text { fill: var(--ink); font: 600 10px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .trend-legend { display: flex; justify-content: flex-end; gap: 35px; color: var(--muted); font: 500 10px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; padding: 0 18px 7px; }
+      .trend-legend { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 7px 35px; color: var(--muted); font: 500 10px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; padding: 0 18px 7px; }
 
       .editorial-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
       .list-panel { min-width: 0; background: var(--surface); box-shadow: var(--shadow); padding: 22px; }
@@ -237,7 +237,7 @@
     <main>
       <header class="masthead">
         <div>
-          <p class="eyebrow" id="week-eyebrow">Week 13 · Nov 23–30, 2026</p>
+          <p class="eyebrow" id="week-eyebrow">Week 14 · Nov 30–Dec 7, 2026</p>
           <h1>Who’s making the strongest impression?</h1>
         </div>
         <p class="mast-note">Ten Indiana paint-your-own-pottery studios, scored on a common 1–10 scale. Orange keeps Fired Arts Studio—the home team—in view through every comparison.</p>
@@ -245,7 +245,8 @@
 
       <nav class="week-nav" aria-label="Dashboard week">
         <div class="week-tabs">
-          <button class="week-tab" type="button" data-week-button="2026-11-30" aria-pressed="true">Nov 30 <span class="latest-tag">Latest</span></button>
+          <button class="week-tab" type="button" data-week-button="2026-12-07" aria-pressed="true">Dec 7 <span class="latest-tag">Latest</span></button>
+          <button class="week-tab" type="button" data-week-button="2026-11-30" aria-pressed="false">Nov 30</button>
           <button class="week-tab" type="button" data-week-button="2026-11-23" aria-pressed="false">Nov 23</button>
           <button class="week-tab" type="button" data-week-button="2026-11-16" aria-pressed="false">Nov 16</button>
           <button class="week-tab" type="button" data-week-button="2026-11-09" aria-pressed="false">Nov 9</button>
@@ -266,7 +267,75 @@
         </div>
       </nav>
 
-            <div class="week-pane" data-week-pane="2026-11-30">
+            <div class="week-pane" data-week-pane="2026-12-07">
+        <section class="scorecards" aria-label="Dec 7 weekly ranking scorecards">
+          <article class="scorecard" data-category="reach"><div class="card-head"><span class="card-number">01</span><h2>Social media reach</h2><p class="definition">Audience size, visibility and posting cadence. Public engagement signals inform the score.</p></div><div class="chart-wrap"><svg class="chart" data-week="2026-12-07" data-chart="reach" role="img"></svg></div><ol class="rationale-list" data-week="2026-12-07" data-rationales="reach"></ol></article>
+          <article class="scorecard" data-category="effort"><div class="card-head"><span class="card-number">02</span><h2>Promotional effort</h2><p class="definition">Effort only: how clearly and consistently each studio promotes—without rewarding audience size or reach.</p></div><div class="chart-wrap"><svg class="chart" data-week="2026-12-07" data-chart="effort" role="img"></svg></div><ol class="rationale-list" data-week="2026-12-07" data-rationales="effort"></ol></article>
+          <article class="scorecard" data-category="storefront"><div class="card-head"><span class="card-number">03</span><h2>Digital storefront</h2><p class="definition">Website usefulness, pricing transparency and how easily a new customer can find an event or book.</p></div><div class="chart-wrap"><svg class="chart" data-week="2026-12-07" data-chart="storefront" role="img"></svg></div><ol class="rationale-list" data-week="2026-12-07" data-rationales="storefront"></ol></article>
+        </section>
+
+        <section aria-labelledby="audience-title-1207">
+          <div class="section-title"><h2 id="audience-title-1207">Audience movement</h2><p>Instagram follower movement from Nov 30 to Dec 7. uPaint Pottery Studio posted the biggest gain by far (+48 to 3,161), ahead of Made in Muncie (+12 to 2,280) and All Fired Up! (+8 to 2,037). Kiln Creations (−1 to 2,348) and Elemental Art Studio (−2 to 454) were losing followers. Fired Arts Studio added +1 to 548.</p></div>
+          <div class="delta-layout">
+            <article class="panel"><div class="panel-head"><h3>Instagram net change</h3><p>Bars show this week’s change; labels show Nov 30 → Dec 7. The two losers are flagged in red.</p></div><svg class="delta-chart" data-delta-week="2026-12-07" role="img" aria-label="Instagram follower net change from Nov 30 to Dec 7"></svg></article>
+            <aside class="side-metrics">
+              <div class="metric-block"><h3>Current Instagram audience</h3><ul class="metric-list"><li class="home"><span>Fired Arts Studio</span><span>548</span></li><li><span>Oh Slip Ceramics</span><span>76</span></li><li><span>Kiln Creations</span><span>2,348</span></li><li><span>uPaint Pottery Studio</span><span>3,161</span></li><li><span>Color Me Mine Carmel</span><span>899</span></li><li><span>Pottery by You &amp; More</span><span>1,970</span></li><li><span>All Fired Up!</span><span>2,037</span></li><li><span>Made in Muncie</span><span>2,280</span></li><li><span>Elemental Art Studio</span><span>454</span></li><li><span>MIYO</span><span>671</span></li></ul></div>
+              <div class="metric-block"><h3>Follower read</h3><ul class="metric-list"><li><span>Biggest gainer</span><span>uPaint +48</span></li><li><span>Second biggest</span><span>Made in Muncie +12</span></li><li class="home"><span>Home team</span><span>Fired Arts +1 · 548</span></li><li><span>Losing followers</span><span class="loss-note">Kiln −1 · Elemental −2</span></li><li><span>Third biggest</span><span>All Fired Up! +8</span></li></ul><p class="data-note">Facebook (approximate): Fired Arts ~5.6K, Kiln ~11K, uPaint ~17K, Made in Muncie ~7.8K, Oh Slip ~1K, Elemental ~2K. No Facebook event Interested/Going counts were publicly discoverable for any studio (login-walled).</p></div>
+            </aside>
+          </div>
+        </section>
+
+        <section aria-labelledby="trend-title-1207">
+          <div class="section-title"><h2 id="trend-title-1207">Ranking trend lines</h2><p>Each line uses the same 1–10 scale across all fourteen sweeps: Sept 19, Sept 21, Sept 28, Oct 5, Oct 12, Oct 17, Oct 19, Oct 26, Nov 2, Nov 9, Nov 16, Nov 23, Nov 30 and Dec 7. Fired Arts stays highlighted in orange.</p></div>
+          <div class="trend-legend" aria-hidden="true"><span>Sept 19</span><span>Sept 21</span><span>Sept 28</span><span>Oct 5</span><span>Oct 12</span><span>Oct 17</span><span>Oct 19</span><span>Oct 26</span><span>Nov 2</span><span>Nov 9</span><span>Nov 16</span><span>Nov 23</span><span>Nov 30</span><span>Dec 7</span></div>
+          <div class="trend-grid" data-trend-weeks="2026-09-19,2026-09-21,2026-09-28,2026-10-05,2026-10-12,2026-10-17,2026-10-19,2026-10-26,2026-11-02,2026-11-09,2026-11-16,2026-11-23,2026-11-30,2026-12-07"></div>
+        </section>
+
+        <section aria-labelledby="activity-title-1207">
+          <div class="section-title"><h2 id="activity-title-1207">This week in the market</h2><p>Verified public activity during Nov 30–Dec 7, with Fired Arts kept in view as the home team.</p></div>
+          <div class="editorial-grid">
+            <article class="list-panel"><h3>Activity highlights</h3><ol class="activity-list">
+              <li data-no="01"><strong>uPaint Pottery Studio:</strong> +48 IG, the week’s biggest gain, most plausibly from the Dec 4 giveaway with @thehoosiermama_ (100 comments) — with a churn caveat after the Dec 7 draw.</li>
+              <li data-no="02"><strong>Kiln Creations:</strong> launched the KILN Chronicles video series (Dec 3) and a Winter Break wheel edition, but still lost a follower (−1) on ~18 posts.</li>
+              <li class="home" data-no="03"><strong>Fired Arts Studio (home team):</strong> First Friday Dec 4 ran with no recap — third straight promoted event with none; earned media (Boundless by Bailey 43 likes, Kokomo Life spotlight) beat every studio-owned post.</li>
+              <li data-no="04"><strong>Oh Slip Ceramics &amp; Elemental Art Studio:</strong> Oh Slip posted for the first time in four weeks (Dec 4 calendar graphic) and Elemental for the first time in ~3 months (Dec 4 gift-certificate photo) — both barely registered.</li>
+              <li data-no="05"><strong>Pottery by You &amp; More:</strong> posted for the first time since Nov 2 (Nov 30 customer-work carousel, 27 likes).</li>
+              <li data-no="06"><strong>Color Me Mine Carmel:</strong> went silent on its own channels (zero posts) but answered 4/4 new Google reviews same-day; aggregate now 4.6/314.</li>
+              <li data-no="07"><strong>Made in Muncie:</strong> Chamber Member of the Month + shop-dog post (65 likes), but its website still shows the old 313 S Walnut address, conflicting hours, and a dead /events link.</li>
+            </ol></article>
+            <article class="list-panel"><h3>Key events</h3><ul class="event-list">
+              <li class="home"><time>Dec 4–31</time><div><strong>Fired Arts Studio</strong><span>First Friday Vintage Tree Painting Dec 4 (ran, no recap); Christmas on Tap at The Mad Tap Dec 11 (no dedicated promo); Lighted Truck Workshop Dec 12, $59, limit 12; K-Pop &amp; Countdown Dec 31 (RSVP only, no price); Winter Break pop-ups Dec 22/23/30.</span></div></li>
+              <li><time>Dec 9–31</time><div><strong>Oh Slip Ceramics</strong><span>Charcuterie Board &amp; Plates Dec 9 $65; Kid’s Day Dec 12 $25; Gnome Dec 16 $45; Christmas items 50% off Dec 29–31.</span></div></li>
+              <li><time>Dec 3–31</time><div><strong>Kiln Creations</strong><span>KILN Chronicles series launch Dec 3; Try It Wheel Winter Break Edition $52/person Dec 22/23/29/30/31; Merry &amp; Bright at Bier Brewery Dec 6 (from $79); Green Meanie Meet &amp; Paint Dec 6; Clay Ornament Night Dec 12; Taylor Swift SINGO Dec 13 ($19.89); Plant Bingo Dec 18.</span></div></li>
+              <li><time>Dec 1–Jan 22</time><div><strong>uPaint Pottery Studio</strong><span>Giveaway with @thehoosiermama_ closed Dec 7 5 PM; Cuddle Club Party Jan 15; Dirty Soda Party Jan 22; 7 school fundraisers Dec 1–8; MRE PTO Dec 11–13; Home School Art Day Dec 14; Paint ’til You Faint Dec 18.</span></div></li>
+              <li><time>Dec 1–31</time><div><strong>All Fired Up!</strong><span>Gift Certificate Special live Dec 1–31 ($5 free with $30+); Kid’s Fun Night Dec 4 (no recap); Homeschool Glass Dec 9 (snowman magnets $20); Family Fun Night Dec 11; Ladies Night Dec 17; Kid’s Fun Shops Dec 21/22/29/30; handprint ornaments deadline Dec 9.</span></div></li>
+              <li><time>Dec 13</time><div><strong>Made in Muncie</strong><span>Pottery Painting at The Guardian Brewing Co. Dec 13, 2–5 PM (off-site, no price found); Nov 22 tree workshop still never recapped.</span></div></li>
+              <li><time>Dec 4</time><div><strong>Elemental Art Studio</strong><span>Gift-certificate photo Dec 4 (first post since Sep 6).</span></div></li>
+              <li><time>Nov 30</time><div><strong>MIYO</strong><span>Nov 30 tree workshop still never recapped.</span></div></li>
+            </ul></article>
+          </div>
+        </section>
+
+        <section class="source-panel" aria-label="Reviews, method and limitations">
+          <div><h3>Reviews this week</h3><p>Color Me Mine Carmel — 4 new Google reviews, all answered same-day: Dec 1 Mikaila Stackpoole (pricing fair, staff attentive); Dec 4 Will (company holiday party, staff helpful); Dec 4 Emily Wheeler (great time, staff filled paints unprompted); plus Nov 29 B Grimm 4-star (catch-up, confirms $10 adult / $5 kids studio fees). Aggregate now 4.6/314 (was 310). No other new reviews verifiably dated Nov 30–Dec 7 for any studio.</p></div>
+          <div class="home-summary"><h3>Home-team read</h3><p><strong>6</strong> reach · <strong>8</strong> promotional effort · <strong>7</strong> digital storefront. 9 posts and earned media that outperformed every studio post, but IG only +1 to 548 and still no First Friday recap.</p></div>
+          <div><h3>How the scores were built</h3><p>Analytical ratings from verified public studio websites and Instagram activity during Nov 30–Dec 7, 2026. Promotional effort intentionally ignores audience size and engagement totals.</p></div>
+          <div><h3>Access notes</h3><p>Instagram counts are exact (Dec 7, verified via instagram-cli). Facebook counts are approximate only; no Facebook event Interested/Going counts were publicly discoverable for any studio (login-walled).</p></div>
+        </section>
+
+        <section class="strategy" aria-labelledby="strategy-title-1207">
+          <div class="strategy-head"><h2 id="strategy-title-1207">Fired Arts: next moves</h2><p>Five priorities from the Nov 30–Dec 7 competitive sweep.</p></div>
+          <ol class="moves">
+            <li><span class="move-no">01</span><h3>Push Dec 11 and Dec 12 today</h3><p>Post a standalone push for Christmas on Tap (Dec 11) and the Lighted Truck (Dec 12) TODAY — both are 4–5 days out and their only social mention is one line in the Dec 1 calendar graphic.</p></li>
+            <li><span class="move-no">02</span><h3>Publish the First Friday recap</h3><p>Finally publish the First Friday recap — the no-recap pattern is now three events deep (Black Friday, Holiday Clay Day, First Friday); the photos already exist in the Dec 4 tree reel, the vendor’s kiln-haul reel, and Kokomo Life’s spotlight.</p></li>
+            <li><span class="move-no">03</span><h3>Put prices on the graphic</h3><p>Put prices on the calendar graphic itself — Oh Slip’s one-post month still does this ($65/$25/$45 printed on the announcement); same fix applies to the events listing page, still hiding prices.</p></li>
+            <li><span class="move-no">04</span><h3>Copy the giveaway playbook</h3><p>Copy uPaint’s giveaway playbook, minus the churn risk: a creator-partnered giveaway is the week’s only proven follower-growth mechanic; partner with a Kokomo creator (Kokomo Life already spotlights the studio for free) and draw after Christmas on Tap.</p></li>
+            <li><span class="move-no">05</span><h3>Copy the review replies</h3><p>Copy CMM Carmel’s review-reply discipline — and prompt at pickup: CMM answered 4/4 new reviews same-day and its aggregate climbed to 314 reviews; Fired Arts sits at 21 reviews with none new in weeks.</p></li>
+          </ol>
+        </section>
+      </div>
+
+            <div class="week-pane" data-week-pane="2026-11-30" hidden>
         <section class="scorecards" aria-label="Nov 30 weekly ranking scorecards">
           <article class="scorecard" data-category="reach"><div class="card-head"><span class="card-number">01</span><h2>Social media reach</h2><p class="definition">Audience size, visibility and posting cadence. Public engagement signals inform the score.</p></div><div class="chart-wrap"><svg class="chart" data-week="2026-11-30" data-chart="reach" role="img"></svg></div><ol class="rationale-list" data-week="2026-11-30" data-rationales="reach"></ol></article>
           <article class="scorecard" data-category="effort"><div class="card-head"><span class="card-number">02</span><h2>Promotional effort</h2><p class="definition">Effort only: how clearly and consistently each studio promotes—without rewarding audience size or reach.</p></div><div class="chart-wrap"><svg class="chart" data-week="2026-11-30" data-chart="effort" role="img"></svg></div><ol class="rationale-list" data-week="2026-11-30" data-rationales="effort"></ol></article>
@@ -1027,8 +1096,8 @@
     <script>
       const HOME = "Fired Arts Studio";
       const STUDIOS = ["Fired Arts Studio", "Oh Slip Ceramics", "Kiln Creations", "uPaint Pottery Studio", "Color Me Mine Carmel", "Pottery by You & More", "All Fired Up!", "Made in Muncie", "Elemental Art Studio", "MIYO"];
-      const weekLabels = { "2026-11-30": "Week 13 · Nov 23–30, 2026", "2026-11-23": "Week 12 · Nov 16–23, 2026", "2026-11-16": "Week 11 · Nov 9–16, 2026", "2026-11-09": "Week 10 · Nov 2–9, 2026", "2026-11-02": "Week 09 · Oct 26–Nov 2, 2026", "2026-10-26": "Week 08 · Oct 19–26, 2026", "2026-10-19": "Week 07 · Oct 12–19, 2026", "2026-10-17": "Week 06 · Oct 12–17, 2026", "2026-10-12": "Week 05 · Oct 5–12, 2026", "2026-10-05": "Week 04 · Sept 28–Oct 5, 2026", "2026-09-28": "Week 03 · Sept 21–28, 2026", "2026-09-21": "Week 02 · Sept 19–21, 2026", "2026-09-19": "Week 01 · Sept 12–19, 2026" };
-      const shortWeekLabels = { "2026-09-19": "Sept 19", "2026-09-21": "Sept 21", "2026-09-28": "Sept 28", "2026-10-05": "Oct 5", "2026-10-12": "Oct 12", "2026-10-17": "Oct 17", "2026-10-19": "Oct 19", "2026-10-26": "Oct 26", "2026-11-02": "Nov 2", "2026-11-09": "Nov 9", "2026-11-16": "Nov 16", "2026-11-23": "Nov 23", "2026-11-30": "Nov 30" };
+      const weekLabels = { "2026-12-07": "Week 14 · Nov 30–Dec 7, 2026", "2026-11-30": "Week 13 · Nov 23–30, 2026", "2026-11-23": "Week 12 · Nov 16–23, 2026", "2026-11-16": "Week 11 · Nov 9–16, 2026", "2026-11-09": "Week 10 · Nov 2–9, 2026", "2026-11-02": "Week 09 · Oct 26–Nov 2, 2026", "2026-10-26": "Week 08 · Oct 19–26, 2026", "2026-10-19": "Week 07 · Oct 12–19, 2026", "2026-10-17": "Week 06 · Oct 12–17, 2026", "2026-10-12": "Week 05 · Oct 5–12, 2026", "2026-10-05": "Week 04 · Sept 28–Oct 5, 2026", "2026-09-28": "Week 03 · Sept 21–28, 2026", "2026-09-21": "Week 02 · Sept 19–21, 2026", "2026-09-19": "Week 01 · Sept 12–19, 2026" };
+      const shortWeekLabels = { "2026-09-19": "Sept 19", "2026-09-21": "Sept 21", "2026-09-28": "Sept 28", "2026-10-05": "Oct 5", "2026-10-12": "Oct 12", "2026-10-17": "Oct 17", "2026-10-19": "Oct 19", "2026-10-26": "Oct 26", "2026-11-02": "Nov 2", "2026-11-09": "Nov 9", "2026-11-16": "Nov 16", "2026-11-23": "Nov 23", "2026-11-30": "Nov 30", "2026-12-07": "Dec 7" };
       const data = {
         "2026-09-19": { reach: [6,4,9,7,3,5,8,8,3,2], effort: [8,8,9,7,2,4,7,6,5,1], storefront: [6,6,9,8,5,3,6,6,4,4] },
         "2026-09-21": { reach: [6,4,9,7,3,5,7,8,4,2], effort: [6,5,9,4,2,3,5,5,6,1], storefront: [6,6,9,8,5,3,6,5,4,4] },
@@ -1042,7 +1111,8 @@
         "2026-11-09": { reach: [6,3,7,6,4,4,7,8,3,2], effort: [8,4,6,6,4,3,8,7,2,2], storefront: [7,6,6,7,4,3,7,7,2,3] },
         "2026-11-16": { reach: [6,3,7,7,5,5,6,7,3,3], effort: [8,4,7,7,6,3,7,6,2,3], storefront: [7,6,6,7,4,3,7,6,2,3] },
         "2026-11-23": { reach: [6,3,7,7,5,5,7,8,3,3], effort: [8,3,6,7,7,2,8,6,2,2], storefront: [7,6,6,8,4,3,7,5,2,3] },
-        "2026-11-30": { reach: [6,3,7,7,5,4,6,9,3,3], effort: [8,3,6,6,7,2,8,6,2,2], storefront: [7,6,6,8,5,3,7,5,2,3] }
+        "2026-11-30": { reach: [6,3,7,7,5,4,6,9,3,3], effort: [8,3,6,6,7,2,8,6,2,2], storefront: [7,6,6,8,5,3,7,5,2,3] },
+        "2026-12-07": { reach: [6,3,6,9,5,4,6,8,3,2], effort: [8,4,8,7,4,4,7,6,3,2], storefront: [7,6,6,8,5,3,7,4,2,3] }
       };
       const trendData = {
         "2026-09-19": { reach: [6,4,9,7,3,5,8,8,3,2], effort: [8,8,9,7,2,4,7,6,5,1], storefront: [6,6,9,8,5,3,6,6,4,4] },
@@ -1057,9 +1127,15 @@
         "2026-11-09": { reach: [6,3,8,7,4,5,7,8,3,3], effort: [8,4,8,7,5,3,7,6,2,3], storefront: [7,6,6,7,4,3,7,6,2,3] },
         "2026-11-16": { reach: [6,3,7,7,5,5,6,7,3,3], effort: [8,4,7,7,6,3,7,6,2,3], storefront: [7,6,6,7,4,3,7,6,2,3] },
         "2026-11-23": { reach: [6,3,7,7,5,5,7,8,3,3], effort: [8,3,6,7,7,2,8,6,2,2], storefront: [7,6,6,8,4,3,7,5,2,3] },
-        "2026-11-30": { reach: [6,3,7,7,5,4,6,9,3,3], effort: [8,3,6,6,7,2,8,6,2,2], storefront: [7,6,6,8,5,3,7,5,2,3] }
+        "2026-11-30": { reach: [6,3,7,7,5,4,6,9,3,3], effort: [8,3,6,6,7,2,8,6,2,2], storefront: [7,6,6,8,5,3,7,5,2,3] },
+        "2026-12-07": { reach: [6,3,6,9,5,4,6,8,3,2], effort: [8,4,8,7,4,4,7,6,3,2], storefront: [7,6,6,8,5,3,7,4,2,3] }
       };
       const rationales = {
+        "2026-12-07": {
+          reach: ["548 (+1); 9 posts, best own 10 FB likes — but earned media (Boundless by Bailey 43 likes) outperformed every studio post", "76 (+1); one FB-only calendar post, 1 like, first post in four weeks", "2,348 (−1, losing) despite ~18 posts; engagement still 1–8 likes, best touch was a customer post (28 likes)", "+48, the week's biggest gain by far; giveaway reel with @thehoosiermama_ drew 100 comments, plus two creator reels and 7 school-fundraiser flyers (churn risk after the Dec 7 draw noted)", "899 (+1) on a silent week; franchise content is carrying the brand, not Carmel", "1,970 (+1); one post after four silent weeks, 27 likes — drift, not reach", "+8 on two Dec 6 carousels, but engagement thin (1 like on the party carousel)", "+12; 3 own posts, shop-dog post 65 likes, Chamber Member of the Month + two earned-media features", "454 (−2, losing); silence broke after ~3 months but the return post got 2 likes", "671 (+1); zero own posts, drift alone"],
+          effort: ["9 posts: December calendar anchor, First Friday promos with clear CTAs, earned-media vendor angle; still no recap (3rd straight event) and no standalone push for Dec 11/12", "One calendar graphic with three priced events + clearance — minimal, but prices printed on the announcement itself", "Best promo week Kiln has had: new KILN Chronicles video series, Winter Break wheel launch, Green Meanie, off-site brewery event, ~18 posts", "Two new January parties (Jellycat Cuddle Club, Dirty Soda night), creator giveaway partnership, December carousel, fundraiser blitz; no recaps", "Zero own posts this week; website/calendar stale; the 4 same-day review replies are the only live effort", "One 8-slide customer-work carousel after a month dark — genuine effort, but no event, offer, or CTA", "Two detailed priced holiday carousels (party to 40, gift-card tiers $25–100), Gift Certificate Special live; docked for the missing Dec 4 recap", "3 own posts with clear seasonal content + off-site brewery event Dec 13; no prices/CTAs on posts, no Nov 22 workshop recap", "Credit for finally posting a seasonally sensible gift-certificate push, but a single low-effort snapshot with no price or CTA", "No own posts; its only recent event was promoted by a partner and never recapped"],
+          storefront: ["14 listings with Buy Ticket buttons and clear holiday hours; prices still hidden from the listing page, K-Pop event is a bare RSVP button", "Membership ($60/mo), Clay Lab ($25), cleaning ($5) on homepage; events page unreachable, no dated events verifiable", "Occasion booking per event with prices in listings; site calendar is JS-gated (email signup only in text fetch)", "Transparent $5–80 pricing, 5 locations, calendar; site lags social on the two new January parties", "Calendar page loads (recurring specials, online reservations, $10/$6 fee transparent) but no dated one-off events, homepage News still 2023, Wednesday '11:00pm' typo persists — third week", "No calendar, no pricing, no online booking (walk-in only)", "Events page lists every special with prices and reservation notes; gift-certificate terms confirmed live; all-inclusive pricing stated; online booking", "Down from 5: site now actively misdirects — old 313 S Walnut address after the public move to 407, hours still disagree; /events 404 re-verified, IG bio links to it", "No website; Facebook page doubles as the site, though fees ($8/$6, pottery $5–35) are public", "Pricing verified on site ($4/$6/$8 fees, wheel $20/$40, clay $2/lb), but no events page and call/message-only booking"]
+        },
         "2026-11-30": {
           reach: ["547 flat; 13 posts, best only 8 likes — volume strong, traction weak", "75 (+2), but silent for a third straight week", "2,349 (+5); 5 posts, glass-ornament session 24 likes was the week's best engagement", "+9 and largest base 3,113 — but only one own post all week", "898 (−4, losing, second straight week) despite 7 polished daily holiday posts; engagement counts unverifiable", "1,969 (+3), on a fourth straight silent stretch — drift, not reach", "Flat at 2,029; 3 posts, best 21 likes on the Wednesday Wow carousel", "+43, biggest gain by far, on steady holiday cadence; busy-studio photo 34 likes; no single viral post", "456 (+2), but silent since Sep 6 — nearly three months", "670 (+1); no own posts, only partner-promoted event tonight"],
           effort: ["13 posts: Black Friday deal reel day-of, First Friday + Lighted Truck promos with clear CTAs, new Christmas on Tap venue partnership; still no Black Friday or Clay Day recap", "Zero posts, third straight silent week; Nov 28 events unverifiable, flyer contradicts itself", "5 posts with priced events — Handprints $32–145, SINGO $19.89 — but heavy on hours graphics and recycled art; no Nov 13–15 recap", "Holiday deals exist — Black Friday free ornament, Cyber Monday gift-card sale — but only one social post promoting any of it; no recaps", "7 polished daily holiday posts across Christmas, Hanukkah, Thanksgiving and gift cards, plus 8/8 new reviews answered", "Silent; fourth straight stretch, site unchanged, no promo", "Full December calendar priced with clear CTAs, gift-certificate terms now live, Pottery To Go + gift-card push, recurring Wednesday Wow series", "Thanksgiving + Small Business Saturday posts with steady cadence; Nov 22 tree workshop never promoted or recapped on its own channels", "Nothing new verifiable, silent since Sep 6", "No own posts; tonight's tree workshop promoted only by a partner"],
@@ -1154,6 +1230,9 @@
         ],
         "2026-11-30": [
           [0,547,547,0],[1,73,75,2],[2,2344,2349,5],[3,3104,3113,9],[4,902,898,-4],[5,1966,1969,3],[6,2029,2029,0],[7,2225,2268,43],[8,454,456,2],[9,669,670,1]
+        ],
+        "2026-12-07": [
+          [0,547,548,1],[1,75,76,1],[2,2349,2348,-1],[3,3113,3161,48],[4,898,899,1],[5,1969,1970,1],[6,2029,2037,8],[7,2268,2280,12],[8,456,454,-2],[9,670,671,1]
         ]
       };
       Object.keys(followerSeries).forEach(week => followerSeries[week] = followerSeries[week].map(([i,from,to,delta]) => ({ name: STUDIOS[i], from, to, delta })));
@@ -1186,7 +1265,7 @@
         const week=svg.dataset.deltaWeek, followers=followerSeries[week]; if(!followers)return;
         const width=Math.max(290,Math.round(svg.getBoundingClientRect().width)),height=510,compact=width<520,left=compact?122:165,right=compact?52:100,top=34,bottom=16,plotWidth=Math.max(110,width-left-right),rowHeight=(height-top-bottom)/followers.length;
         const minDelta=Math.min(0,...followers.map(d=>d.delta)),maxDelta=Math.max(1,...followers.map(d=>d.delta)),negativeShare=minDelta<0?.12:0,zeroX=left+plotWidth*negativeShare,positiveWidth=plotWidth*(1-negativeShare),negativeWidth=plotWidth*negativeShare;
-        svg.replaceChildren(); svg.setAttribute("viewBox",`0 0 ${width} ${height}`); const previous=week==="2026-11-30"?"Nov 23":week==="2026-11-23"?"Nov 16":week==="2026-11-16"?"Nov 9":week==="2026-11-09"?"Nov 2":week==="2026-11-02"?"Oct 26":week==="2026-10-26"?"Oct 19":week==="2026-10-19"?"Oct 12":week==="2026-10-12"?"Oct 5":week==="2026-10-05"?"Sept 28":week==="2026-09-28"?"Sept 21":"Sept 19";
+        svg.replaceChildren(); svg.setAttribute("viewBox",`0 0 ${width} ${height}`); const previous=week==="2026-12-07"?"Nov 30":week==="2026-11-30"?"Nov 23":week==="2026-11-23"?"Nov 16":week==="2026-11-16"?"Nov 9":week==="2026-11-09"?"Nov 2":week==="2026-11-02"?"Oct 26":week==="2026-10-26"?"Oct 19":week==="2026-10-19"?"Oct 12":week==="2026-10-12"?"Oct 5":week==="2026-10-05"?"Sept 28":week==="2026-09-28"?"Sept 21":"Sept 19";
         svg.append(svgEl("title",{},`Instagram follower net change from ${previous} to ${shortWeekLabels[week]}`),svgEl("desc",{},followers.map(d=>`${d.name}: ${d.from} to ${d.to}, ${d.delta>=0?"+":""}${d.delta}`).join("; ")));
         const step=maxDelta>10?6:2,ticks=[]; if(minDelta<0)ticks.push(minDelta); for(let t=0;t<=maxDelta;t+=step)ticks.push(t); if(ticks[ticks.length-1]!==maxDelta)ticks.push(maxDelta);
         ticks.forEach(tick=>{ const x=tick<0?zeroX-(Math.abs(tick)/Math.abs(minDelta))*negativeWidth:zeroX+(tick/maxDelta)*positiveWidth; svg.append(svgEl("line",{x1:x,x2:x,y1:top-9,y2:height-bottom,class:tick===0?"baseline":"grid-line"}),svgEl("text",{x,y:14,"text-anchor":"middle",class:"axis-text"},tick>0?`+${tick}`:String(tick))); });
